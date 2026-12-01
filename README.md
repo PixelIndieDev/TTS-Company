@@ -5,6 +5,9 @@ A text-to-speech library mod for Lethal Company that integrates the lightweight,
 
 > Marked as `AI-Generated` cause of the AI TTS it produces.
 
+> [!IMPORTANT]
+> This is no longer available as a mod and will not receive any future updates.
+
 ## For devs
 - **[Usage Guides](https://pixelindiedev.github.io/TTS-Company-docs/gettingstarted_docs.html)**
 - **[API Documentation](https://pixelindiedev.github.io/TTS-Company-docs/api_docs.html)**
